@@ -1,5 +1,6 @@
 +++
 title = "Guinea Pig Fleece Cage Liners & Small Pet Resources"
+hideClosedPopup = true  # liner page: no closed-booking pop-up
 shortTitle = "Small Pet Resources"
 description = "Guinea pig fleece cage liners, C&C cages and premium hay. Shop Clinical Series liners and trusted small pet resources from House of Guineas."
 og_image = "happyRat.jpg"
