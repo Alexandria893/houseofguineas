@@ -31,6 +31,8 @@
     {{ block "footer" . }}
       {{ partial "footer/footer.html" . }}
     {{ end }}
+
+    {{ if not .Params.hideClosedPopup }}{{ partial "closed-popup.html" . }}{{ end }}
   </body>
 
 </html>

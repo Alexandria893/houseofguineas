@@ -1,5 +1,6 @@
 +++
 title = "Clinical Series Fleece Liners — All-in-One & Antimicrobial"
+hideClosedPopup = true  # liner page: no closed-booking pop-up
 shortTitle = "Clinical Series Fleece Liners"
 description = "The only pre-activated, all-in-one guinea pig fleece liner for 2x4 C&C cages — entirely medical-grade, antimicrobial fabric with silver ion technology throughout. Pre-activated, no prep washes. $465 for two liners that last 6+ years. Handmade in SF."
 type = "product"
