@@ -1706,6 +1706,25 @@ html:has(.closed-popup), body:has(.closed-popup) { overflow: hidden !important; 
   box-shadow: 0 0 0 3px var(--color-pink);
 }
 .closed-popup__icon svg { width: 36px; height: 36px; }
+/* Sleeping guinea pig in the pop-up icon: breathes slowly, its z's drift */
+.closed-popup__icon svg.gp-sleep { overflow: visible; }
+.gp-sleep .gp-body {
+  transform-box: fill-box;
+  transform-origin: 50% 100%;
+  animation: gp-breathe 3.6s ease-in-out infinite;
+}
+.gp-sleep .gp-z { animation: gp-z-drift 3.6s ease-in-out infinite; }
+@keyframes gp-breathe {
+  0%, 100% { transform: scale(1, 1); }
+  50%      { transform: scale(1.03, 1.07); }
+}
+@keyframes gp-z-drift {
+  0%, 100% { opacity: 0.35; transform: translateY(0.8px); }
+  50%      { opacity: 1;    transform: translateY(-0.8px); }
+}
+@media (prefers-reduced-motion: reduce) {
+  .gp-sleep .gp-body, .gp-sleep .gp-z { animation: none !important; }
+}
 .closed-popup__title {
   font-family: var(--font-heading);
   font-weight: 700;
